@@ -2,6 +2,6 @@
 # Portainer lo clona de GitHub y lo vuelve a desplegar solo cuando hay un commit nuevo (GitOps, polling 1 min)
 services:
   gitops-web:
-    image: nginx:1.28-alpine
+    image: nginx:1.29-alpine
     container_name: gitops-web
     restart: unless-stopped
